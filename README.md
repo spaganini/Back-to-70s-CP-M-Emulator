@@ -1,4 +1,4 @@
-Back to 70s: a generic-CP/M 8080-based computer emulator in a single web page.
+<h2>Back to 70s: a generic-CP/M 8080-based computer emulator in a single web page.</h2>
 
 It emulates a full Intel 8080.
 A built-in assembler lets you edit and re-assemble the examples.
@@ -7,4 +7,6 @@ Disk features and user-provided software:
 <li>You're able to use both floppy disks A: and B:</li>
 <li>You're able to ADD files to both floppy disks unit (that is: you can <i>upload/i> your own programs (.COM) and generic files to a single disk.</li>
 <li>You can insert a blank B: disk available and use it as a data disk</li>
+
+<img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
 
