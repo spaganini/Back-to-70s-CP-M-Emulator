@@ -4,7 +4,8 @@
 It even comes with the iconic wooden frame that's so 70s!
 A built-in assembler lets you edit and re-assemble the examples.
 The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> prompt that understands DIR, CLS, VER and program names.
-Disk features and user-provided software:
+
+<h2>Disk features and user-provided software:</h2>
 <li>You're able to use both floppy disks A: and B:</li>
 <li>You're able to ADD files to both floppy disks unit (that is: you can <i>upload</i> your own programs (.COM) and generic files to a single disk.</li>
 <li>You can insert a blank B: disk available and use it as a data disk</li>
