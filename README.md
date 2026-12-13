@@ -14,11 +14,11 @@ Disk features and user-provided software:
 Work in progress on this.
 As of today, I've been testing:
 <li>MBASIC.COM 5.21</li>
-<li>>Zork 1</li>
+<li>Zork 1</li>
 <li>StarTrek.BAS (yes, the original game)</li>
 <li>Othello</li>
 <li>Almost all of David Ahl Disk #3 Basic game listings</li>
 
-<h>Note:</h2>
+<h2>Note:</h2>
 Part of the code has been created by Claude: it helped <b>a lot</b> with the first attempt at building an 8080 emulator and sort out most BDOS and CP/M basic stuff.
 I've been <del>tweaking</del> playing with it a lot and I'm still working for an optimal result with both emulation and speed.
