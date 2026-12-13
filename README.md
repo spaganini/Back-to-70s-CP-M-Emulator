@@ -1,6 +1,6 @@
 <h2>Back to 70s: a generic-CP/M 8080-based computer emulator in a single web page.</h2>
 
-<b<Back to 70s</b> emulates a generic 8080-based computer with a CP/M-alike operating system able to run <b>some</b> software.
+<b>Back to 70s</b> emulates a generic 8080-based computer with a CP/M-alike operating system able to run <b>some</b> software.
 It even comes with the iconic wooden frame that's so 70s!
 A built-in assembler lets you edit and re-assemble the examples.
 The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> prompt that understands DIR, CLS, VER and program names.
