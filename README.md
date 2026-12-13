@@ -10,3 +10,6 @@ Disk features and user-provided software:
 
 <img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
 
+Note:
+Part of the code has been created by Claude: it helped <b>a lot</b> with the first attempt at building an 8080 emulator and sort out most BDOS and CP/M basic stuff.
+I've been <del>tweaking</del> playing with it a lot and I'm still working for an optimal result with both emulation and speed.
