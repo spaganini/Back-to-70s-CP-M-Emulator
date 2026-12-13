@@ -5,7 +5,7 @@ A built-in assembler lets you edit and re-assemble the examples.
 The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> prompt that understands DIR, CLS, VER and program names.
 Disk features and user-provided software:
 <li>You're able to use both floppy disks A: and B:</li>
-<li>You're able to ADD files to both floppy disks unit (that is: you can <i>upload/i> your own programs (.COM) and generic files to a single disk.</li>
+<li>You're able to ADD files to both floppy disks unit (that is: you can <i>upload</i> your own programs (.COM) and generic files to a single disk.</li>
 <li>You can insert a blank B: disk available and use it as a data disk</li>
 
 <img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
