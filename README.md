@@ -12,7 +12,7 @@ Disk features and user-provided software:
 <img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
 
 <h2>Tested software disks and files</h2>
-Work in progress on this.
+Work in progress on this - a full list with URLs and compatibility notes will follow.
 As of today, I've been testing:
 <li>MBASIC.COM 5.21</li>
 <li>Zork 1</li>
