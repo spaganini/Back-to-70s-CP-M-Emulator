@@ -23,3 +23,7 @@ As of today, I've been testing:
 <h2>Note:</h2>
 Part of the code has been created by Claude: it helped <b>a lot</b> with the first attempt at building an 8080 emulator and sort out most BDOS and CP/M basic stuff.
 I've been <del>tweaking</del> playing with it a lot and I'm still working for an optimal result with both emulation and speed.
+
+<h2>Disclaimer:</h2>
+All trademarks, service marks, and trade names mentioned on this site are the property of their respective owners.
+It goes the very same as with any vintage computer project: study, reseaarch, preservation and knowledge are the final goal.
