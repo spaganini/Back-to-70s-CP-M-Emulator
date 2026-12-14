@@ -9,6 +9,7 @@ The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> 
 <li>You're able to use both floppy disks A: and B:</li>
 <li>You're able to ADD files to both floppy disks unit (that is: you can <i>upload</i> your own programs (.COM) and generic files to a single disk.</li>
 <li>You can insert a blank B: disk available and use it as a data disk</li>
+<br />
 
 <img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
 
@@ -19,7 +20,7 @@ As of today, I've been successfully testing:
 <li><b>MBASIC.COM 5.21</b>: can you really think of a CP/M machine without this BASIC interpreter? (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
 <li><b>Zork 1</b>: the classic adventure (https://electrickery.hosting.philpem.me.uk/comp/trs80-4p/trs80Archives_cpm/zork188c.zip)</li>
 <li>Most of the programs in the <b>CP/M User Group (CPMUG) archive</b> have been tested <i></i>and they're a lot!</i>  (https://www.s100computers.com/Software%20Folder/Programs%20Archive%20Store/CPMUGFiles%20Contents.htm)</li>
-<li><<b>StarTrek.BAS</b> (yes, the original game, see CPMUG)</li>
+<li><b>StarTrek.BAS</b> (yes, the original game, see CPMUG)</li>
 <li><b>Othello</b> - both .COM and .BAS (see CPMUG)</li>
 <li>Almost all of <b>David Ahl Disk #3 Basic game listings</b> (https://deramp.com/downloads/altair/software/icom_floppy/FD3812/Creative%20Computing%20Games%20Disk%203/BASICGAMES3-8IN-SSSD.DSK)</li>
 
