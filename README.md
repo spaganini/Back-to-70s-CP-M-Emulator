@@ -13,14 +13,15 @@ The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> 
 <img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
 
 <h2>Tested software disks and files</h2>
-Work in progress on this - a full list with URLs and compatibility notes will follow.
-As of today, I've been testing:
-<li>MBASIC.COM 5.21 (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
-<li>Zork 1 (https://electrickery.hosting.philpem.me.uk/comp/trs80-4p/trs80Archives_cpm/zork188c.zip)</li>
-<li>Most of the programs in the CP/M User Group (CPMUG) have been tested - see below  (https://www.s100computers.com/Software%20Folder/Programs%20Archive%20Store/CPMUGFiles%20Contents.htm)</li>
-<li>StarTrek.BAS (yes, the original game, see CPMUG)</li>
-<li>Othello - both .COM and .BAS (see CPMUG)</li>
-<li>Almost all of David Ahl Disk #3 Basic game listings (https://deramp.com/downloads/altair/software/icom_floppy/FD3812/Creative%20Computing%20Games%20Disk%203/BASICGAMES3-8IN-SSSD.DSK)</li>
+Still work in progress on this side - a full list with URLs and compatibility notes will follow.
+
+As of today, I've been successfully testing:
+<li><b>MBASIC.COM 5.21</b>: can you really think of a CP/M machine without this BASIC interpreter? (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
+<li><b>Zork 1</b>: the classic adventure (https://electrickery.hosting.philpem.me.uk/comp/trs80-4p/trs80Archives_cpm/zork188c.zip)</li>
+<li>Most of the programs in the <b>CP/M User Group (CPMUG) archive</b> have been tested <i></i>and they're a lot!</i>  (https://www.s100computers.com/Software%20Folder/Programs%20Archive%20Store/CPMUGFiles%20Contents.htm)</li>
+<li><<b>StarTrek.BAS</b> (yes, the original game, see CPMUG)</li>
+<li><b>Othello</b> - both .COM and .BAS (see CPMUG)</li>
+<li>Almost all of <b>David Ahl Disk #3 Basic game listings</b> (https://deramp.com/downloads/altair/software/icom_floppy/FD3812/Creative%20Computing%20Games%20Disk%203/BASICGAMES3-8IN-SSSD.DSK)</li>
 
 <h2>Note:</h2>
 Part of the code has been created by Claude: it helped <b>a lot</b> with the first attempt at building an 8080 emulator and sort out most BDOS and CP/M basic stuff.
