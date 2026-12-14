@@ -1,6 +1,6 @@
 <h2>Back to 70s: a generic-CP/M 8080-based computer emulator in a single web page.</h2>
 
-<b>Back to 70s</b> emulates a generic 8080-based computer with a CP/M-alike operating system able to run <b>some</b> software.
+<b>Back to 70s</b> emulates a generic 8080-based computer with a CP/M-alike operating system able to run <b>some</b> software in a single web page - so it's quite portable and usable on any platform (PCs/Macs/tablets/smartphones...)
 It even comes with the iconic wooden frame that's so 70s!
 A built-in assembler lets you edit and re-assemble the examples.
 The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> prompt that understands DIR, CLS, VER and program names.
@@ -15,7 +15,7 @@ The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> 
 <h2>Tested software disks and files</h2>
 Work in progress on this - a full list with URLs and compatibility notes will follow.
 As of today, I've been testing:
-<li>MBASIC.COM 5.21</li>
+<li>MBASIC.COM 5.21 (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
 <li>Zork 1</li>
 <li>StarTrek.BAS (yes, the original game)</li>
 <li>Othello</li>
