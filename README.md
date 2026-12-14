@@ -18,8 +18,8 @@ As of today, I've been testing:
 <li>MBASIC.COM 5.21 (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
 <li>Zork 1</li>
 <li>Most of the programs in the CP/M User Group (CPMUG) have been tested - see below  (https://www.s100computers.com/Software%20Folder/Programs%20Archive%20Store/CPMUGFiles%20Contents.htm)</li>
-<ui>StarTrek.BAS (yes, the original game)</ui>
-<ui>Othello - both .COM and .BAS</ui>
+<li>StarTrek.BAS (yes, the original game, see CPMUG)</li>
+<li>Othello - both .COM and .BAS (see CPMUG)</li>
 <li>Almost all of David Ahl Disk #3 Basic game listings (https://deramp.com/downloads/altair/software/icom_floppy/FD3812/Creative%20Computing%20Games%20Disk%203/BASICGAMES3-8IN-SSSD.DSK)</li>
 
 <h2>Note:</h2>
