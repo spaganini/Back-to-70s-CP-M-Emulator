@@ -11,7 +11,7 @@ The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> 
 <li>You can insert a blank B: disk available and use it as a data disk</li>
 <br />
 
-<img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="https://github.com/user-attachments/assets/536c1b9f-cc7f-4e8a-8ee2-76337e97d7a6" />
+<img width="2064" height="2622" alt="Back to 70s CPM 8080 Computer Emulator" src="Back to 70s CPM 8080 Computer Emulator v. 0.2.png" />
 
 <h2>Tested software disks and files</h2>
 Still work in progress on this side - a full list with URLs and compatibility notes will follow.
