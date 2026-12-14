@@ -17,9 +17,10 @@ Work in progress on this - a full list with URLs and compatibility notes will fo
 As of today, I've been testing:
 <li>MBASIC.COM 5.21 (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
 <li>Zork 1</li>
-<li>StarTrek.BAS (yes, the original game)</li>
-<li>Othello</li>
-<li>Almost all of David Ahl Disk #3 Basic game listings</li>
+<li>Most of the programs in the CP/M User Group (CPMUG) have been tested - see below  (https://www.s100computers.com/Software%20Folder/Programs%20Archive%20Store/CPMUGFiles%20Contents.htm)</li>
+<ui>StarTrek.BAS (yes, the original game)</ui>
+<ui>Othello - both .COM and .BAS</ui>
+<li>Almost all of David Ahl Disk #3 Basic game listings (https://deramp.com/downloads/altair/software/icom_floppy/FD3812/Creative%20Computing%20Games%20Disk%203/BASICGAMES3-8IN-SSSD.DSK)</li>
 
 <h2>Note:</h2>
 Part of the code has been created by Claude: it helped <b>a lot</b> with the first attempt at building an 8080 emulator and sort out most BDOS and CP/M basic stuff.
