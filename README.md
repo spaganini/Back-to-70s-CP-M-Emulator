@@ -16,7 +16,7 @@ The CP/M system calls (BDOS) are handled in JavaScript, and there is a small A> 
 Work in progress on this - a full list with URLs and compatibility notes will follow.
 As of today, I've been testing:
 <li>MBASIC.COM 5.21 (http://www.retroarchive.org/cpm/lang/Mbasic.com)</li>
-<li>Zork 1</li>
+<li>Zork 1 (https://electrickery.hosting.philpem.me.uk/comp/trs80-4p/trs80Archives_cpm/zork188c.zip)</li>
 <li>Most of the programs in the CP/M User Group (CPMUG) have been tested - see below  (https://www.s100computers.com/Software%20Folder/Programs%20Archive%20Store/CPMUGFiles%20Contents.htm)</li>
 <li>StarTrek.BAS (yes, the original game, see CPMUG)</li>
 <li>Othello - both .COM and .BAS (see CPMUG)</li>
