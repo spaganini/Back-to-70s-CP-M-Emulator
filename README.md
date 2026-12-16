@@ -24,6 +24,11 @@ As of today, I've been successfully testing:
 <li><b>Othello</b> - both .COM and .BAS (see CPMUG)</li>
 <li>Almost all of <b>David Ahl Disk #3 Basic game listings</b> (https://deramp.com/downloads/altair/software/icom_floppy/FD3812/Creative%20Computing%20Games%20Disk%203/BASICGAMES3-8IN-SSSD.DSK)</li>
 
+<h2>References</h2>
+<li>The original Digital Research CP/M Reference Guide https://www.cpm.z80.de/manuals/SC-CPM.pdf</li>
+<li>A partial list of CP/M Computers in UK https://www.retrocompute.co.uk/list-of-cpm-computers/</li>
+<li>Wikipedia CP/M page, what else? https://en.wikipedia.org/wiki/CP/M</li>
+
 <h2>Note:</h2>
 Part of the code has been created by Claude: it helped <b>a lot</b> with the first attempt at building an 8080 emulator and sort out most BDOS and CP/M basic stuff.
 I've been <del>tweaking</del> playing with it a lot and I'm still working for an optimal result with both emulation and speed.
